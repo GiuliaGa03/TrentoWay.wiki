@@ -18,7 +18,7 @@ Mappe: API esterne per geolocalizzazione e mappatura
 **Attori del Sistema, Requisiti funzionali, Requisiti non funzionali:**
 [I DELIVERABLE.pdf](https://github.com/user-attachments/files/20365802/I.DELIVERABLE.pdf)
 
-**Diagramma dei componenti, Diagramma delle Classi, Vincolo OCL**
+**Diagramma dei componenti, Diagramma delle Classi, Vincoli OCL**
 [II DELIVERABLE (2).pdf](https://github.com/user-attachments/files/20365844/II.DELIVERABLE.2.pdf)
 
 **Progetto universitario** – Università di Trento – Gruppo 11
